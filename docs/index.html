@@ -31,7 +31,7 @@
     <form id="pantalla-seleccion" class="pantalla" hidden>
       <h1 class="titulo-pantalla" data-texto="prepara"></h1>
       <p class="intro" data-texto="subtitulo"></p>
-      <fieldset class="tarjeta">
+      <fieldset class="bloque">
         <legend data-texto="pasoTipos"></legend>
         <div class="grupos">
           <div class="grupo" data-grupo="binarios">
@@ -39,36 +39,38 @@
               <h3 data-texto="binarios"></h3>
               <button type="button" class="enlace" data-marcar="binarios" data-texto="todos"></button>
             </div>
-            <div class="opciones" id="tipos-binarios"></div>
+            <div class="opciones opciones--pildoras" id="tipos-binarios"></div>
           </div>
           <div class="grupo" data-grupo="ternarios">
             <div class="grupo__cabecera">
               <h3 data-texto="ternarios"></h3>
               <button type="button" class="enlace" data-marcar="ternarios" data-texto="todos"></button>
             </div>
-            <div class="opciones" id="tipos-ternarios"></div>
+            <div class="opciones opciones--pildoras" id="tipos-ternarios"></div>
           </div>
         </div>
       </fieldset>
 
-      <fieldset class="tarjeta">
+      <fieldset class="bloque">
         <legend data-texto="pasoSistemas"></legend>
-        <div class="opciones opciones--fila" id="sistemas"></div>
+        <div class="opciones opciones--pildoras" id="sistemas"></div>
       </fieldset>
 
-      <fieldset class="tarjeta">
+      <fieldset class="bloque">
         <legend data-texto="pasoModo"></legend>
-        <div class="opciones opciones--fila" id="modos"></div>
+        <div class="opciones opciones--seg" id="modos"></div>
       </fieldset>
 
-      <fieldset class="tarjeta">
+      <fieldset class="bloque">
         <legend data-texto="pasoCantidad"></legend>
-        <div class="opciones opciones--fila" id="cantidades"></div>
+        <div class="opciones opciones--seg" id="cantidades"></div>
       </fieldset>
 
       <div class="barra-empezar">
-        <p id="resumen" aria-live="polite"></p>
-        <button type="submit" class="boton boton--principal" id="empezar" data-texto="empezar"></button>
+        <div class="contenedor barra-empezar__fila">
+          <p id="resumen" aria-live="polite"></p>
+          <button type="submit" class="boton boton--principal" id="empezar" data-texto="empezar"></button>
+        </div>
       </div>
     </form>
 

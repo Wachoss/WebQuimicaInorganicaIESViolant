@@ -36,6 +36,7 @@ function crearOpcion({ tipo, nombre, valor, texto, ayuda, marcada }) {
     const small = document.createElement('small');
     small.textContent = ayuda;
     textos.append(small);
+    label.title = ayuda; // en las píldoras la ayuda solo se ve si están desactivadas
   }
   label.append(input, textos);
   return label;
