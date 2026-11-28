@@ -283,7 +283,7 @@ function prepararTablas() {
   const dialogo = $('#dialogo-tabla');
   for (const boton of document.querySelectorAll('[data-tabla]')) {
     boton.addEventListener('click', () => {
-      const titulo = boton.textContent;
+      const titulo = t(boton.dataset.titulo);
       $('#dialogo-titulo').textContent = titulo;
       const ruta = `img/tabla-${boton.dataset.tabla}.jpg`;
       Object.assign($('#dialogo-imagen'), { src: ruta, alt: titulo });
