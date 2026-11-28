@@ -51,6 +51,7 @@ export const textos = {
     pideFormula: '¿Qué fórmula tiene?',
     pideNombre: '¿Cómo se llama en nomenclatura {sistema}?',
     pistaFormula: 'Escribe los números normales: H2O',
+    seVera: 'Se verá así:',
     pistaNombre: 'Las tildes y las mayúsculas no cuentan',
     comprobar: 'Comprobar',
     siguiente: 'Siguiente',

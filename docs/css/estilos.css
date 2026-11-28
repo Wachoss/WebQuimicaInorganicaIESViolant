@@ -285,14 +285,11 @@ a.boton { text-decoration: none; display: inline-flex; align-items: center; }
 .marcador { display: flex; gap: 1rem; }
 .marcador__acierto strong { color: var(--bien); }
 .marcador__fallo strong { color: var(--mal); }
-.progreso {
-  height: 6px;
-  background: var(--borde);
-  border-radius: 3px;
-  overflow: hidden;
-  margin-bottom: 1rem;
-}
-.progreso__relleno { height: 100%; background: var(--principal); transition: width 0.3s; }
+.progreso { display: flex; gap: 3px; margin-bottom: 1rem; }
+.progreso i { flex: 1; height: 6px; border-radius: 3px; background: var(--borde); transition: background 0.2s; }
+.progreso i.progreso__actual { background: var(--principal); opacity: 0.45; }
+.progreso i.progreso__bien { background: var(--bien); }
+.progreso i.progreso__mal { background: var(--mal); }
 
 .pregunta { text-align: center; padding-block: 2rem; }
 .pregunta__etiqueta {
@@ -328,6 +325,7 @@ a.boton { text-decoration: none; display: inline-flex; align-items: center; }
 .pregunta__campo input.campo--mal { border-color: var(--mal); }
 .pregunta__campo input.campo--bien { border-color: var(--bien); }
 .pregunta__pista { margin: 0.4rem 0 1.25rem; font-size: 0.85rem; color: var(--suave); }
+.pregunta__vista { color: var(--texto); font-size: 1.1rem; }
 .pregunta__botones { display: flex; gap: 0.75rem; justify-content: center; flex-wrap: wrap; }
 
 .mensaje { min-height: 1.5rem; margin-top: 1.25rem; }

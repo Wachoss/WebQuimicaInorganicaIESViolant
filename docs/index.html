@@ -83,7 +83,7 @@
           <span class="marcador__fallo"><span data-texto="fallos"></span>: <strong id="n-fallos">0</strong></span>
         </span>
       </div>
-      <div class="progreso" aria-hidden="true"><div class="progreso__relleno" id="progreso"></div></div>
+      <div class="progreso" id="progreso" aria-hidden="true"></div>
 
       <form id="formulario-respuesta" class="tarjeta pregunta" autocomplete="off">
         <p class="pregunta__etiqueta" id="etiqueta-seccion"></p>
@@ -94,6 +94,7 @@
           <input id="respuesta" type="text" spellcheck="false" autocapitalize="off" autocorrect="off">
         </label>
         <p class="pregunta__pista" id="pista"></p>
+        <p class="pregunta__pista" id="vista" hidden><span data-texto="seVera"></span> <b class="pregunta__vista" id="vista-formula"></b></p>
         <div class="pregunta__botones">
           <button type="submit" class="boton boton--principal" id="comprobar" data-texto="comprobar"></button>
           <button type="button" class="boton boton--principal" id="siguiente" hidden></button>
