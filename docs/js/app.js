@@ -36,6 +36,7 @@ function crearOpcion({ tipo, nombre, valor, texto, ayuda, marcada }) {
     const small = document.createElement('small');
     small.textContent = ayuda;
     textos.append(small);
+    label.title = ayuda; // en las píldoras la ayuda solo se ve si están desactivadas
   }
   label.append(input, textos);
   return label;
@@ -163,6 +164,8 @@ async function empezar() {
     test = new Test(preguntas, (pregunta, respuesta) => esCorrecta(pregunta, respuesta, pregunta.seccion.compuestos));
     $('#n-aciertos').textContent = '0';
     $('#n-fallos').textContent = '0';
+    // Una rayita por pregunta: se pinta de verde o rojo al responderla.
+    $('#progreso').replaceChildren(...preguntas.map(() => document.createElement('i')));
     mostrarPantalla('#pantalla-test');
     pintarPregunta();
   } catch (error) {
@@ -177,7 +180,7 @@ function pintarPregunta() {
   const { seccion, compuesto, modo } = test.actual;
   const total = test.preguntas.length;
   $('#contador-pregunta').textContent = t('preguntaDe', { n: test.indice + 1, total });
-  $('#progreso').style.width = `${(test.indice / total) * 100}%`;
+  $('#progreso').children[test.indice].className = 'progreso__actual';
   $('#etiqueta-seccion').textContent = `${t(`tipo.${seccion.tipo}`)} · ${t(`sistema.${seccion.sistema}`)}`;
 
   const formular = modo === 'formulacion';
@@ -191,6 +194,7 @@ function pintarPregunta() {
 
   const campo = $('#respuesta');
   campo.value = '';
+  actualizarVista();
   campo.disabled = false;
   campo.classList.remove('campo--mal', 'campo--bien');
   $('#mensaje').replaceChildren();
@@ -198,6 +202,15 @@ function pintarPregunta() {
   $('#comprobar').hidden = false;
   $('#siguiente').hidden = true;
   campo.focus();
+}
+
+/** Debajo de la respuesta, enseña con subíndices la fórmula que se está escribiendo. */
+function actualizarVista() {
+  const texto = $('#respuesta').value.trim();
+  const mostrar = test.actual.modo === 'formulacion' && texto !== '';
+  if (mostrar) pintarFormula($('#vista-formula'), texto);
+  $('#vista').hidden = !mostrar;
+  $('#pista').hidden = mostrar;
 }
 
 function comprobar() {
@@ -233,6 +246,7 @@ function comprobar() {
     campo.classList.add('campo--mal');
   }
 
+  $('#progreso').children[test.indice].className = resultado === 'acierto' ? 'progreso__bien' : 'progreso__mal';
   $('#n-aciertos').textContent = test.aciertos;
   $('#n-fallos').textContent = test.fallos.length;
   campo.disabled = true;
@@ -283,7 +297,7 @@ function prepararTablas() {
   const dialogo = $('#dialogo-tabla');
   for (const boton of document.querySelectorAll('[data-tabla]')) {
     boton.addEventListener('click', () => {
-      const titulo = boton.textContent;
+      const titulo = t(boton.dataset.titulo);
       $('#dialogo-titulo').textContent = titulo;
       const ruta = `img/tabla-${boton.dataset.tabla}.jpg`;
       Object.assign($('#dialogo-imagen'), { src: ruta, alt: titulo });
@@ -310,6 +324,7 @@ async function iniciar() {
     else comprobar();
   });
   $('#siguiente').addEventListener('click', avanzar);
+  $('#respuesta').addEventListener('input', actualizarVista);
   $('#salir').addEventListener('click', () => mostrarPantalla('#pantalla-seleccion'));
   $('#repetir').addEventListener('click', empezar);
   $('#cambiar').addEventListener('click', () => mostrarPantalla('#pantalla-seleccion'));

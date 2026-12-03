@@ -5,21 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Formulación inorgánica · IES Violant de Casalduch</title>
   <meta name="description" content="Practica formulación y nomenclatura inorgánica con baterías de preguntas.">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚗️</text></svg>">
+  <link rel="icon" href="img/icono.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/estilos.css">
   <script type="module" src="js/app.js"></script>
 </head>
 <body>
   <header class="cabecera">
     <div class="contenedor cabecera__fila">
-      <div>
-        <h1 data-texto="titulo"></h1>
-        <p class="cabecera__subtitulo" data-texto="subtitulo"></p>
-      </div>
-      <nav class="cabecera__tablas">
-        <a class="boton boton--suave" href="constructor.html" data-texto="irConstructor"></a>
-        <button type="button" class="boton boton--suave" data-tabla="valencias" data-texto="tablaValencias"></button>
-        <button type="button" class="boton boton--suave" data-tabla="periodica" data-texto="tablaPeriodica"></button>
+      <a class="marca" href="index.html">
+        <span class="marca__logo" aria-hidden="true">H<sub>2</sub>O</span>
+        <span data-texto="titulo"></span>
+      </a>
+      <nav class="cabecera__enlaces">
+        <button type="button" class="cabecera__enlace" data-tabla="valencias" data-titulo="tablaValencias" data-texto="enlace.valencias"></button>
+        <button type="button" class="cabecera__enlace" data-tabla="periodica" data-titulo="tablaPeriodica" data-texto="tablaPeriodica"></button>
+        <a class="cabecera__enlace" href="constructor.html" data-texto="enlace.constructor"></a>
       </nav>
     </div>
   </header>
@@ -29,7 +29,9 @@
 
     <!-- Pantalla 1: elegir la batería -->
     <form id="pantalla-seleccion" class="pantalla" hidden>
-      <fieldset class="tarjeta">
+      <h1 class="titulo-pantalla" data-texto="prepara"></h1>
+      <p class="intro" data-texto="subtitulo"></p>
+      <fieldset class="bloque">
         <legend data-texto="pasoTipos"></legend>
         <div class="grupos">
           <div class="grupo" data-grupo="binarios">
@@ -37,36 +39,38 @@
               <h3 data-texto="binarios"></h3>
               <button type="button" class="enlace" data-marcar="binarios" data-texto="todos"></button>
             </div>
-            <div class="opciones" id="tipos-binarios"></div>
+            <div class="opciones opciones--pildoras" id="tipos-binarios"></div>
           </div>
           <div class="grupo" data-grupo="ternarios">
             <div class="grupo__cabecera">
               <h3 data-texto="ternarios"></h3>
               <button type="button" class="enlace" data-marcar="ternarios" data-texto="todos"></button>
             </div>
-            <div class="opciones" id="tipos-ternarios"></div>
+            <div class="opciones opciones--pildoras" id="tipos-ternarios"></div>
           </div>
         </div>
       </fieldset>
 
-      <fieldset class="tarjeta">
+      <fieldset class="bloque">
         <legend data-texto="pasoSistemas"></legend>
-        <div class="opciones opciones--fila" id="sistemas"></div>
+        <div class="opciones opciones--pildoras" id="sistemas"></div>
       </fieldset>
 
-      <fieldset class="tarjeta">
+      <fieldset class="bloque">
         <legend data-texto="pasoModo"></legend>
-        <div class="opciones opciones--fila" id="modos"></div>
+        <div class="opciones opciones--seg" id="modos"></div>
       </fieldset>
 
-      <fieldset class="tarjeta">
+      <fieldset class="bloque">
         <legend data-texto="pasoCantidad"></legend>
-        <div class="opciones opciones--fila" id="cantidades"></div>
+        <div class="opciones opciones--seg" id="cantidades"></div>
       </fieldset>
 
       <div class="barra-empezar">
-        <p id="resumen" aria-live="polite"></p>
-        <button type="submit" class="boton boton--principal" id="empezar" data-texto="empezar"></button>
+        <div class="contenedor barra-empezar__fila">
+          <p id="resumen" aria-live="polite"></p>
+          <button type="submit" class="boton boton--principal" id="empezar" data-texto="empezar"></button>
+        </div>
       </div>
     </form>
 
@@ -79,7 +83,7 @@
           <span class="marcador__fallo"><span data-texto="fallos"></span>: <strong id="n-fallos">0</strong></span>
         </span>
       </div>
-      <div class="progreso" aria-hidden="true"><div class="progreso__relleno" id="progreso"></div></div>
+      <div class="progreso" id="progreso" aria-hidden="true"></div>
 
       <form id="formulario-respuesta" class="tarjeta pregunta" autocomplete="off">
         <p class="pregunta__etiqueta" id="etiqueta-seccion"></p>
@@ -90,6 +94,7 @@
           <input id="respuesta" type="text" spellcheck="false" autocapitalize="off" autocorrect="off">
         </label>
         <p class="pregunta__pista" id="pista"></p>
+        <p class="pregunta__pista" id="vista" hidden><span data-texto="seVera"></span> <b class="pregunta__vista" id="vista-formula"></b></p>
         <div class="pregunta__botones">
           <button type="submit" class="boton boton--principal" id="comprobar" data-texto="comprobar"></button>
           <button type="button" class="boton boton--principal" id="siguiente" hidden></button>

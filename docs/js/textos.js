@@ -7,6 +7,9 @@ export const textos = {
   es: {
     titulo: 'Formulación inorgánica',
     subtitulo: 'Practica formulación y nomenclatura con baterías de preguntas a tu medida.',
+    prepara: 'Prepara tu test',
+    'enlace.valencias': 'Valencias',
+    'enlace.constructor': 'Constructor',
 
     pasoTipos: '1. ¿Qué compuestos quieres practicar?',
     pasoSistemas: '2. ¿Con qué nomenclaturas?',
@@ -48,6 +51,7 @@ export const textos = {
     pideFormula: '¿Qué fórmula tiene?',
     pideNombre: '¿Cómo se llama en nomenclatura {sistema}?',
     pistaFormula: 'Escribe los números normales: H2O',
+    seVera: 'Se verá así:',
     pistaNombre: 'Las tildes y las mayúsculas no cuentan',
     comprobar: 'Comprobar',
     siguiente: 'Siguiente',
@@ -80,7 +84,7 @@ export const textos = {
     // Constructor de compuestos (constructor.html)
     'c.titulo': 'Constructor de compuestos',
     'c.subtitulo': 'Junta fichas de iones hasta que las cargas se compensen y descubre la fórmula y el nombre.',
-    'c.volver': 'Ir a los tests',
+    'c.volver': 'Tests',
     'c.paso1': '1. Elige dos elementos',
     'c.paso1.ayuda': 'Toca dos elementos de la tabla. Los que no pueden combinarse con el primero se apagan.',
     'c.metal': 'Metal',
