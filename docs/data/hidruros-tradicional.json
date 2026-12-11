@@ -34,12 +34,16 @@
     {
       "formula": "PH3",
       "nombre": "Fosfano",
-      "alternativos": []
+      "alternativos": [
+        "Fosfina"
+      ]
     },
     {
       "formula": "AsH3",
       "nombre": "Arsano",
-      "alternativos": []
+      "alternativos": [
+        "Arsina"
+      ]
     },
     {
       "formula": "H2O",
@@ -84,7 +88,9 @@
     {
       "formula": "SbH3",
       "nombre": "Estibano",
-      "alternativos": []
+      "alternativos": [
+        "Estibina"
+      ]
     },
     {
       "formula": "HCN(aq)",
