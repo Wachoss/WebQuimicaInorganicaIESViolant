@@ -80,6 +80,11 @@
       "formula": "HI(aq)",
       "nombre": "Ácido yodhídrico",
       "alternativos": []
+    },
+    {
+      "formula": "SbH3",
+      "nombre": "Estibano",
+      "alternativos": []
     }
   ]
 }
