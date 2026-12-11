@@ -573,17 +573,23 @@
     {
       "formula": "TeF2",
       "nombre": "Fluoruro de teluro(II)",
-      "alternativos": []
+      "alternativos": [
+        "Fluoruro de telurio(II)"
+      ]
     },
     {
       "formula": "TeF4",
       "nombre": "Fluoruro de teluro(IV)",
-      "alternativos": []
+      "alternativos": [
+        "Fluoruro de telurio(IV)"
+      ]
     },
     {
       "formula": "TeF6",
       "nombre": "Fluoruro de teluro(VI)",
-      "alternativos": []
+      "alternativos": [
+        "Fluoruro de telurio(VI)"
+      ]
     },
     {
       "formula": "ClF",
@@ -972,17 +978,23 @@
     {
       "formula": "TeCl2",
       "nombre": "Cloruro de teluro(II)",
-      "alternativos": []
+      "alternativos": [
+        "Cloruro de telurio(II)"
+      ]
     },
     {
       "formula": "TeCl4",
       "nombre": "Cloruro de teluro(IV)",
-      "alternativos": []
+      "alternativos": [
+        "Cloruro de telurio(IV)"
+      ]
     },
     {
       "formula": "TeCl6",
       "nombre": "Cloruro de teluro(VI)",
-      "alternativos": []
+      "alternativos": [
+        "Cloruro de telurio(VI)"
+      ]
     },
     {
       "formula": "BrCl",
@@ -1351,17 +1363,23 @@
     {
       "formula": "TeBr2",
       "nombre": "Bromuro de teluro(II)",
-      "alternativos": []
+      "alternativos": [
+        "Bromuro de telurio(II)"
+      ]
     },
     {
       "formula": "TeBr4",
       "nombre": "Bromuro de teluro(IV)",
-      "alternativos": []
+      "alternativos": [
+        "Bromuro de telurio(IV)"
+      ]
     },
     {
       "formula": "TeBr6",
       "nombre": "Bromuro de teluro(VI)",
-      "alternativos": []
+      "alternativos": [
+        "Bromuro de telurio(VI)"
+      ]
     },
     {
       "formula": "IBr",
@@ -1710,16 +1728,32 @@
     {
       "formula": "TeI2",
       "nombre": "Yoduro de teluro(II)",
-      "alternativos": []
+      "alternativos": [
+        "Yoduro de telurio(II)"
+      ]
     },
     {
       "formula": "TeI4",
       "nombre": "Yoduro de teluro(IV)",
-      "alternativos": []
+      "alternativos": [
+        "Yoduro de telurio(IV)"
+      ]
     },
     {
       "formula": "TeI6",
       "nombre": "Yoduro de teluro(VI)",
+      "alternativos": [
+        "Yoduro de telurio(VI)"
+      ]
+    },
+    {
+      "formula": "NaCN",
+      "nombre": "Cianuro de sodio",
+      "alternativos": []
+    },
+    {
+      "formula": "KCN",
+      "nombre": "Cianuro de potasio",
       "alternativos": []
     }
   ]

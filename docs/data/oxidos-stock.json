@@ -371,17 +371,23 @@
     {
       "formula": "TeO",
       "nombre": "Óxido de teluro(II)",
-      "alternativos": []
+      "alternativos": [
+        "Óxido de telurio(II)"
+      ]
     },
     {
       "formula": "TeO2",
       "nombre": "Óxido de teluro(IV)",
-      "alternativos": []
+      "alternativos": [
+        "Óxido de telurio(IV)"
+      ]
     },
     {
       "formula": "TeO3",
       "nombre": "Óxido de teluro(VI)",
-      "alternativos": []
+      "alternativos": [
+        "Óxido de telurio(VI)"
+      ]
     }
   ]
 }

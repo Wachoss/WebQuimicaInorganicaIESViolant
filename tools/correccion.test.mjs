@@ -67,3 +67,16 @@ test('test: dos intentos por pregunta', () => {
   assert.equal(t.fallos.length, 1);
   assert.equal(t.porcentaje, 50);
 });
+
+test('datos: los binarios aceptan los mismos nombres que el constructor', async () => {
+  const { readFileSync } = await import('node:fs');
+  const leer = (id) => JSON.parse(readFileSync(new URL(`../docs/data/${id}.json`, import.meta.url))).compuestos;
+  const oxidos = leer('oxidos-sistematica');
+  const buscar = (f) => oxidos.find((c) => c.formula === f);
+  assert.equal(esCorrecta(nombrar(buscar('Al2O3')), 'Trióxido de dialuminio', oxidos), true);
+  assert.equal(esCorrecta(nombrar(buscar('Ga2O3')), 'Óxido de galio', oxidos), true);
+  assert.equal(esCorrecta(nombrar(buscar('CrO')), 'Monóxido de cromo', oxidos), true);
+  assert.equal(esCorrecta(nombrar(buscar('N2O5')), 'Pentóxido de dinitrógeno', oxidos), true);
+  // Sin prefijos solo si hay una valencia: "óxido de hierro" no basta para Fe2O3.
+  assert.equal(esCorrecta(nombrar(buscar('Fe2O3')), 'Óxido de hierro', oxidos), false);
+});

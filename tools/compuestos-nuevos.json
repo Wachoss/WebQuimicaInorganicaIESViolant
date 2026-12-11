@@ -1,5 +1,5 @@
 {
-  "_nota": "Compuestos que no estaban en la web original. Los de origen 'profesora' vienen de la hoja 'Stock Ternario Oxosales' del Excel que mandó la profesora de FQ (2026-11-13); se corrigieron las erratas indicadas en 'cambios'.",
+  "_nota": "Compuestos que no estaban en la web original. Los de origen 'profesora' vienen de la hoja 'Stock Ternario Oxosales' del Excel que mandó la profesora de FQ (2026-11-13); se corrigieron las erratas indicadas en 'cambios'. Los que llevan 'origen' explican de dónde salen.",
   "cambios": [
     "RbClO3 \"Clorato de rubido\" -> RbClO3 \"Clorato de rubidio\"",
     "HgClO3 \"Clorato de mercurio(I)\" -> Hg2(ClO3)2 \"Clorato de mercurio(I)\"",
@@ -172,6 +172,10 @@
     { "seccion": "oxosales-stock", "formula": "CuCr2O7", "nombre": "Dicromato de cobre(II)" },
     { "seccion": "oxosales-stock", "formula": "Ag2Cr2O7", "nombre": "Dicromato de plata" },
     { "seccion": "oxosales-stock", "formula": "Al2(Cr2O7)3", "nombre": "Dicromato de aluminio" },
-    { "seccion": "oxosales-stock", "formula": "Pb(Cr2O7)2", "nombre": "Dicromato de plomo(IV)" }
+    { "seccion": "oxosales-stock", "formula": "Pb(Cr2O7)2", "nombre": "Dicromato de plomo(IV)" },
+    { "seccion": "hidruros-tradicional", "formula": "SbH3", "nombre": "Estibano", "origen": "IUPAC: nombre de hidruro progenitor, como fosfano y arsano. Faltaba en la web aunque el constructor ya lo daba." },
+    { "seccion": "hidruros-tradicional", "formula": "HCN(aq)", "nombre": "Ácido cianhídrico", "origen": "Estaba en oxoácidos, pero no tiene oxígeno. Como el resto de hidrácidos, el nombre de ácido es para la disolución: lleva (aq)." },
+    { "seccion": "sales-stock", "formula": "NaCN", "nombre": "Cianuro de sodio", "origen": "Estaba en oxosales, pero no tiene oxígeno. Es la sal del ácido cianhídrico y se nombra como las sales de hidrácidos (cloruro, sulfuro...)." },
+    { "seccion": "sales-stock", "formula": "KCN", "nombre": "Cianuro de potasio", "origen": "Estaba en oxosales, pero no tiene oxígeno. Es la sal del ácido cianhídrico y se nombra como las sales de hidrácidos (cloruro, sulfuro...)." }
   ]
 }

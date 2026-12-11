@@ -1,5 +1,5 @@
 {
-  "_nota": "Valencias de la tabla de valencias de la web (docs/img/tabla-valencias.jpg), sin Ti ni V porque no salen en los ejercicios. 'positivas': cargas con las que el elemento actúa delante en la fórmula; 'negativa': la carga con la que actúa detrás (como -uro). 'raiz': para formar el nombre en -uro. Excepción: galio (solo 3) y silicio (solo 4) siguen el criterio de la profesora de FQ, no la tabla, así que en Stock van sin número romano.",
+  "_nota": "Valencias de la tabla de valencias de la web (docs/img/tabla-valencias.jpg), sin Ti ni V porque no salen en los ejercicios. 'positivas': cargas con las que el elemento actúa delante en la fórmula; 'negativa': la carga con la que actúa detrás (como -uro). 'raiz': para formar el nombre en -uro. Galio (solo 3) y silicio (solo 4, y -4) siguen el criterio de la profesora de FQ, así que en Stock van sin número romano; la imagen de la tabla se retocó para que diga lo mismo.",
   "elementos": [
     {"simbolo": "H", "nombre": "hidrógeno", "periodo": 1, "grupo": 1, "metal": false, "positivas": [1], "negativa": 1, "raiz": "hidr"},
     {"simbolo": "Li", "nombre": "litio", "periodo": 2, "grupo": 1, "metal": true, "positivas": [1]},

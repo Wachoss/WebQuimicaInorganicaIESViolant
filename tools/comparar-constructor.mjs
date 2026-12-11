@@ -25,6 +25,7 @@ for (const { id, tipo, sistema } of secciones) {
   const avisos = [];
   for (const c of leer(`${id}.json`).compuestos) {
     if (c.formula.endsWith('(aq)')) continue; // mismo nombre que sin (aq)
+    if (c.formula.includes('CN')) continue; // cianuros: el ion CN⁻ no es un elemento, el constructor no lo tiene
     revisados++;
     const generado = deducir(c.formula, elementos, tipo === 'peroxidos');
     if (!generado) {

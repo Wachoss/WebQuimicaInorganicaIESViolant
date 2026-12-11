@@ -22,9 +22,9 @@ const NOMBRES_TRADICIONALES = {
   SiH4: ['Silano'],
   GeH4: ['Germano'],
   NH3: ['Amoníaco', 'Azano'],
-  PH3: ['Fosfano'],
-  AsH3: ['Arsano'],
-  SbH3: ['Estibano'],
+  PH3: ['Fosfano', 'Fosfina'], // fosfina, arsina y estibina: nombres tradicionales que la IUPAC ya no recomienda, pero aún se enseñan
+  AsH3: ['Arsano', 'Arsina'],
+  SbH3: ['Estibano', 'Estibina'],
 };
 
 export function mcd(a, b) {
