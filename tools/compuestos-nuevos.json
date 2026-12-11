@@ -173,6 +173,7 @@
     { "seccion": "oxosales-stock", "formula": "Ag2Cr2O7", "nombre": "Dicromato de plata" },
     { "seccion": "oxosales-stock", "formula": "Al2(Cr2O7)3", "nombre": "Dicromato de aluminio" },
     { "seccion": "oxosales-stock", "formula": "Pb(Cr2O7)2", "nombre": "Dicromato de plomo(IV)" },
-    { "seccion": "hidruros-tradicional", "formula": "SbH3", "nombre": "Estibano", "origen": "IUPAC: nombre de hidruro progenitor, como fosfano y arsano. Faltaba en la web aunque el constructor ya lo daba." }
+    { "seccion": "hidruros-tradicional", "formula": "SbH3", "nombre": "Estibano", "origen": "IUPAC: nombre de hidruro progenitor, como fosfano y arsano. Faltaba en la web aunque el constructor ya lo daba." },
+    { "seccion": "hidruros-tradicional", "formula": "HCN(aq)", "nombre": "Ácido cianhídrico", "origen": "Estaba en oxoácidos, pero no tiene oxígeno. Como el resto de hidrácidos, el nombre de ácido es para la disolución: lleva (aq)." }
   ]
 }

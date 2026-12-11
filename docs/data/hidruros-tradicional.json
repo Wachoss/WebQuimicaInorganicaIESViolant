@@ -85,6 +85,11 @@
       "formula": "SbH3",
       "nombre": "Estibano",
       "alternativos": []
+    },
+    {
+      "formula": "HCN(aq)",
+      "nombre": "Ácido cianhídrico",
+      "alternativos": []
     }
   ]
 }
