@@ -690,17 +690,23 @@
     {
       "formula": "TeF2",
       "nombre": "Difluoruro de teluro",
-      "alternativos": []
+      "alternativos": [
+        "Difluoruro de telurio"
+      ]
     },
     {
       "formula": "TeF4",
       "nombre": "Tetrafluoruro de teluro",
-      "alternativos": []
+      "alternativos": [
+        "Tetrafluoruro de telurio"
+      ]
     },
     {
       "formula": "TeF6",
       "nombre": "Hexafluoruro de teluro",
-      "alternativos": []
+      "alternativos": [
+        "Hexafluoruro de telurio"
+      ]
     },
     {
       "formula": "ClF",
@@ -1133,17 +1139,23 @@
     {
       "formula": "TeCl2",
       "nombre": "Dicloruro de teluro",
-      "alternativos": []
+      "alternativos": [
+        "Dicloruro de telurio"
+      ]
     },
     {
       "formula": "TeCl4",
       "nombre": "Tetracloruro de teluro",
-      "alternativos": []
+      "alternativos": [
+        "Tetracloruro de telurio"
+      ]
     },
     {
       "formula": "TeCl6",
       "nombre": "Hexacloruro de teluro",
-      "alternativos": []
+      "alternativos": [
+        "Hexacloruro de telurio"
+      ]
     },
     {
       "formula": "BrCl",
@@ -1554,17 +1566,23 @@
     {
       "formula": "TeBr2",
       "nombre": "Dibromuro de teluro",
-      "alternativos": []
+      "alternativos": [
+        "Dibromuro de telurio"
+      ]
     },
     {
       "formula": "TeBr4",
       "nombre": "Tetrabromuro de teluro",
-      "alternativos": []
+      "alternativos": [
+        "Tetrabromuro de telurio"
+      ]
     },
     {
       "formula": "TeBr6",
       "nombre": "Hexabromuro de teluro",
-      "alternativos": []
+      "alternativos": [
+        "Hexabromuro de telurio"
+      ]
     },
     {
       "formula": "IBr",
@@ -1953,17 +1971,23 @@
     {
       "formula": "TeI2",
       "nombre": "Diyoduro de teluro",
-      "alternativos": []
+      "alternativos": [
+        "Diyoduro de telurio"
+      ]
     },
     {
       "formula": "TeI4",
       "nombre": "Tetrayoduro de teluro",
-      "alternativos": []
+      "alternativos": [
+        "Tetrayoduro de telurio"
+      ]
     },
     {
       "formula": "TeI6",
       "nombre": "Hexayoduro de teluro",
-      "alternativos": []
+      "alternativos": [
+        "Hexayoduro de telurio"
+      ]
     },
     {
       "formula": "MnS",

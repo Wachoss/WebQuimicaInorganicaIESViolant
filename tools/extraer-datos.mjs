@@ -220,6 +220,18 @@ for (const s of secciones.values()) {
   }
 }
 
+// El elemento 52 se llama "telurio" (nombre preferido por la RAE y la RSEQ,
+// Anales de Química, 2016) o "teluro" (variante admitida). La web usa
+// "teluro": se aceptan los dos. No afecta a telururo ni a telurito.
+for (const s of secciones.values()) {
+  for (const c of s.compuestos) {
+    for (const n of [c.nombre, ...c.alternativos]) {
+      const variante = n.replace(/ de teluro\b/, ' de telurio');
+      if (variante !== n && !c.alternativos.includes(variante)) c.alternativos.push(variante);
+    }
+  }
+}
+
 // Un nombre no puede valer para dos fórmulas de la misma sección: en modo
 // formulación se aceptarían las dos.
 for (const s of secciones.values()) {

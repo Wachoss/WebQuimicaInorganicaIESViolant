@@ -464,18 +464,24 @@
       "formula": "TeO",
       "nombre": "Óxido de teluro",
       "alternativos": [
-        "Monóxido de teluro"
+        "Monóxido de teluro",
+        "Óxido de telurio",
+        "Monóxido de telurio"
       ]
     },
     {
       "formula": "TeO2",
       "nombre": "Dióxido de teluro",
-      "alternativos": []
+      "alternativos": [
+        "Dióxido de telurio"
+      ]
     },
     {
       "formula": "TeO3",
       "nombre": "Trióxido de teluro",
-      "alternativos": []
+      "alternativos": [
+        "Trióxido de telurio"
+      ]
     },
     {
       "formula": "OCl2",
