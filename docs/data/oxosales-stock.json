@@ -5,16 +5,6 @@
   "sistema": "stock",
   "compuestos": [
     {
-      "formula": "NaCN",
-      "nombre": "Cianuro de sodio",
-      "alternativos": []
-    },
-    {
-      "formula": "KCN",
-      "nombre": "Cianuro de potasio",
-      "alternativos": []
-    },
-    {
       "formula": "Li2CO2",
       "nombre": "Carbonito de litio",
       "alternativos": []

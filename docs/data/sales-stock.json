@@ -1745,6 +1745,16 @@
       "alternativos": [
         "Yoduro de telurio(VI)"
       ]
+    },
+    {
+      "formula": "NaCN",
+      "nombre": "Cianuro de sodio",
+      "alternativos": []
+    },
+    {
+      "formula": "KCN",
+      "nombre": "Cianuro de potasio",
+      "alternativos": []
     }
   ]
 }

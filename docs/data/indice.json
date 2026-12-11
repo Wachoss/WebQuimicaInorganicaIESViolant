@@ -53,7 +53,7 @@
     "tipo": "sales",
     "grupo": "binarios",
     "sistema": "stock",
-    "total": 340
+    "total": 342
   },
   {
     "id": "peroxidos-stock",
@@ -74,7 +74,7 @@
     "tipo": "oxosales",
     "grupo": "ternarios",
     "sistema": "stock",
-    "total": 569
+    "total": 567
   },
   {
     "id": "sales-acidas-stock",
