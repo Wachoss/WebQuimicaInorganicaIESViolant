@@ -7,57 +7,84 @@
     {
       "formula": "Li2S",
       "nombre": "Sulfuro de litio",
-      "alternativos": []
+      "alternativos": [
+        "Sulfuro de dilitio",
+        "Monosulfuro de dilitio"
+      ]
     },
     {
       "formula": "Na2S",
       "nombre": "Sulfuro de sodio",
-      "alternativos": []
+      "alternativos": [
+        "Sulfuro de disodio",
+        "Monosulfuro de disodio"
+      ]
     },
     {
       "formula": "K2S",
       "nombre": "Sulfuro de potasio",
-      "alternativos": []
+      "alternativos": [
+        "Sulfuro de dipotasio",
+        "Monosulfuro de dipotasio"
+      ]
     },
     {
       "formula": "Rb2S",
       "nombre": "Sulfuro de rubidio",
-      "alternativos": []
+      "alternativos": [
+        "Sulfuro de dirubidio",
+        "Monosulfuro de dirubidio"
+      ]
     },
     {
       "formula": "Cs2S",
       "nombre": "Sulfuro de cesio",
-      "alternativos": []
+      "alternativos": [
+        "Sulfuro de dicesio",
+        "Monosulfuro de dicesio"
+      ]
     },
     {
       "formula": "BeS",
       "nombre": "Sulfuro de berilio",
-      "alternativos": []
+      "alternativos": [
+        "Monosulfuro de berilio"
+      ]
     },
     {
       "formula": "MgS",
       "nombre": "Sulfuro de magnesio",
-      "alternativos": []
+      "alternativos": [
+        "Monosulfuro de magnesio"
+      ]
     },
     {
       "formula": "CaS",
       "nombre": "Sulfuro de calcio",
-      "alternativos": []
+      "alternativos": [
+        "Monosulfuro de calcio"
+      ]
     },
     {
       "formula": "SrS",
       "nombre": "Sulfuro de estroncio",
-      "alternativos": []
+      "alternativos": [
+        "Monosulfuro de estroncio"
+      ]
     },
     {
       "formula": "BaS",
       "nombre": "Sulfuro de bario",
-      "alternativos": []
+      "alternativos": [
+        "Monosulfuro de bario"
+      ]
     },
     {
       "formula": "CrS",
       "nombre": "Sulfuro de cromo",
-      "alternativos": []
+      "alternativos": [
+        "Monosulfuro de cromo"
+      ]
     },
     {
       "formula": "Cr2S3",
@@ -82,7 +109,9 @@
     {
       "formula": "FeS",
       "nombre": "Sulfuro de hierro",
-      "alternativos": []
+      "alternativos": [
+        "Monosulfuro de hierro"
+      ]
     },
     {
       "formula": "Fe2S3",
@@ -92,7 +121,9 @@
     {
       "formula": "CoS",
       "nombre": "Sulfuro de cobalto",
-      "alternativos": []
+      "alternativos": [
+        "Monosulfuro de cobalto"
+      ]
     },
     {
       "formula": "Co2S3",
@@ -102,7 +133,9 @@
     {
       "formula": "NiS",
       "nombre": "Sulfuro de níquel",
-      "alternativos": []
+      "alternativos": [
+        "Monosulfuro de níquel"
+      ]
     },
     {
       "formula": "Ni2S3",
@@ -112,22 +145,30 @@
     {
       "formula": "Cu2S",
       "nombre": "Sulfuro de dicobre",
-      "alternativos": []
+      "alternativos": [
+        "Monosulfuro de dicobre"
+      ]
     },
     {
       "formula": "CuS",
       "nombre": "Sulfuro de cobre",
-      "alternativos": []
+      "alternativos": [
+        "Monosulfuro de cobre"
+      ]
     },
     {
       "formula": "ZnS",
       "nombre": "Sulfuro de zinc",
-      "alternativos": []
+      "alternativos": [
+        "Monosulfuro de zinc"
+      ]
     },
     {
       "formula": "PdS",
       "nombre": "Sulfuro de paladio",
-      "alternativos": []
+      "alternativos": [
+        "Monosulfuro de paladio"
+      ]
     },
     {
       "formula": "PdS2",
@@ -137,7 +178,9 @@
     {
       "formula": "PtS",
       "nombre": "Sulfuro de platino",
-      "alternativos": []
+      "alternativos": [
+        "Monosulfuro de platino"
+      ]
     },
     {
       "formula": "PtS2",
@@ -147,27 +190,38 @@
     {
       "formula": "Ag2S",
       "nombre": "Sulfuro de plata",
-      "alternativos": []
+      "alternativos": [
+        "Sulfuro de diplata",
+        "Monosulfuro de diplata"
+      ]
     },
     {
       "formula": "CdS",
       "nombre": "Sulfuro de cadmio",
-      "alternativos": []
+      "alternativos": [
+        "Monosulfuro de cadmio"
+      ]
     },
     {
       "formula": "Hg2S",
       "nombre": "Sulfuro de dimercurio",
-      "alternativos": []
+      "alternativos": [
+        "Monosulfuro de dimercurio"
+      ]
     },
     {
       "formula": "HgS",
       "nombre": "Sulfuro de mercurio",
-      "alternativos": []
+      "alternativos": [
+        "Monosulfuro de mercurio"
+      ]
     },
     {
       "formula": "Au2S",
       "nombre": "Sulfuro de dioro",
-      "alternativos": []
+      "alternativos": [
+        "Monosulfuro de dioro"
+      ]
     },
     {
       "formula": "Au2S3",
@@ -177,7 +231,9 @@
     {
       "formula": "Al2S3",
       "nombre": "Sulfuro de aluminio",
-      "alternativos": []
+      "alternativos": [
+        "Trisulfuro de dialuminio"
+      ]
     },
     {
       "formula": "CS2",
@@ -187,7 +243,9 @@
     {
       "formula": "SnS",
       "nombre": "Sulfuro de estaño",
-      "alternativos": []
+      "alternativos": [
+        "Monosulfuro de estaño"
+      ]
     },
     {
       "formula": "SnS2",
@@ -197,7 +255,9 @@
     {
       "formula": "PbS",
       "nombre": "Sulfuro de plomo",
-      "alternativos": []
+      "alternativos": [
+        "Monosulfuro de plomo"
+      ]
     },
     {
       "formula": "PbS2",
@@ -207,12 +267,16 @@
     {
       "formula": "SiC",
       "nombre": "Carburo de silicio",
-      "alternativos": []
+      "alternativos": [
+        "Monocarburo de silicio"
+      ]
     },
     {
       "formula": "CrN",
       "nombre": "Nitruro de cromo",
-      "alternativos": []
+      "alternativos": [
+        "Mononitruro de cromo"
+      ]
     },
     {
       "formula": "Fe3N2",
@@ -222,77 +286,109 @@
     {
       "formula": "FeN",
       "nombre": "Nitruro de hierro",
-      "alternativos": []
+      "alternativos": [
+        "Mononitruro de hierro"
+      ]
     },
     {
       "formula": "Na3N",
       "nombre": "Nitruro de sodio",
-      "alternativos": []
+      "alternativos": [
+        "Nitruro de trisodio",
+        "Mononitruro de trisodio"
+      ]
     },
     {
       "formula": "Ca3N2",
       "nombre": "Nitruro de calcio",
-      "alternativos": []
+      "alternativos": [
+        "Dinitruro de tricalcio"
+      ]
     },
     {
       "formula": "Na3P",
       "nombre": "Fosfuro de sodio",
-      "alternativos": []
+      "alternativos": [
+        "Fosfuro de trisodio",
+        "Monofosfuro de trisodio"
+      ]
     },
     {
       "formula": "Ca3P2",
       "nombre": "Fosfuro de calcio",
-      "alternativos": []
+      "alternativos": [
+        "Difosfuro de tricalcio"
+      ]
     },
     {
       "formula": "LiF",
       "nombre": "Fluoruro de litio",
-      "alternativos": []
+      "alternativos": [
+        "Monofluoruro de litio"
+      ]
     },
     {
       "formula": "NaF",
       "nombre": "Fluoruro de sodio",
-      "alternativos": []
+      "alternativos": [
+        "Monofluoruro de sodio"
+      ]
     },
     {
       "formula": "KF",
       "nombre": "Fluoruro de potasio",
-      "alternativos": []
+      "alternativos": [
+        "Monofluoruro de potasio"
+      ]
     },
     {
       "formula": "RbF",
       "nombre": "Fluoruro de rubidio",
-      "alternativos": []
+      "alternativos": [
+        "Monofluoruro de rubidio"
+      ]
     },
     {
       "formula": "CsF",
       "nombre": "Fluoruro de cesio",
-      "alternativos": []
+      "alternativos": [
+        "Monofluoruro de cesio"
+      ]
     },
     {
       "formula": "BeF2",
       "nombre": "Fluoruro de berilio",
-      "alternativos": []
+      "alternativos": [
+        "Difluoruro de berilio"
+      ]
     },
     {
       "formula": "MgF2",
       "nombre": "Fluoruro de magnesio",
-      "alternativos": []
+      "alternativos": [
+        "Difluoruro de magnesio"
+      ]
     },
     {
       "formula": "CaF2",
       "nombre": "Fluoruro de calcio",
-      "alternativos": []
+      "alternativos": [
+        "Difluoruro de calcio"
+      ]
     },
     {
       "formula": "SrF2",
       "nombre": "Fluoruro de estroncio",
-      "alternativos": []
+      "alternativos": [
+        "Difluoruro de estroncio"
+      ]
     },
     {
       "formula": "BaF2",
       "nombre": "Fluoruro de bario",
-      "alternativos": []
+      "alternativos": [
+        "Difluoruro de bario"
+      ]
     },
     {
       "formula": "CrF2",
@@ -357,7 +453,9 @@
     {
       "formula": "CuF",
       "nombre": "Fluoruro de cobre",
-      "alternativos": []
+      "alternativos": [
+        "Monofluoruro de cobre"
+      ]
     },
     {
       "formula": "CuF2",
@@ -367,7 +465,9 @@
     {
       "formula": "ZnF2",
       "nombre": "Fluoruro de zinc",
-      "alternativos": []
+      "alternativos": [
+        "Difluoruro de zinc"
+      ]
     },
     {
       "formula": "PdF2",
@@ -392,12 +492,16 @@
     {
       "formula": "AgF",
       "nombre": "Fluoruro de plata",
-      "alternativos": []
+      "alternativos": [
+        "Monofluoruro de plata"
+      ]
     },
     {
       "formula": "CdF2",
       "nombre": "Fluoruro de cadmio",
-      "alternativos": []
+      "alternativos": [
+        "Difluoruro de cadmio"
+      ]
     },
     {
       "formula": "Hg2F2",
@@ -412,7 +516,9 @@
     {
       "formula": "AuF",
       "nombre": "Fluoruro de oro",
-      "alternativos": []
+      "alternativos": [
+        "Monofluoruro de oro"
+      ]
     },
     {
       "formula": "AuF3",
@@ -422,22 +528,30 @@
     {
       "formula": "BF3",
       "nombre": "Fluoruro de boro",
-      "alternativos": []
+      "alternativos": [
+        "Trifluoruro de boro"
+      ]
     },
     {
       "formula": "AlF3",
       "nombre": "Fluoruro de aluminio",
-      "alternativos": []
+      "alternativos": [
+        "Trifluoruro de aluminio"
+      ]
     },
     {
       "formula": "GaF3",
       "nombre": "Trifluoruro de galio",
-      "alternativos": []
+      "alternativos": [
+        "Fluoruro de galio"
+      ]
     },
     {
       "formula": "InF",
       "nombre": "Fluoruro de indio",
-      "alternativos": []
+      "alternativos": [
+        "Monofluoruro de indio"
+      ]
     },
     {
       "formula": "InF3",
@@ -447,7 +561,9 @@
     {
       "formula": "TlF",
       "nombre": "Fluoruro de talio",
-      "alternativos": []
+      "alternativos": [
+        "Monofluoruro de talio"
+      ]
     },
     {
       "formula": "TlF3",
@@ -462,7 +578,9 @@
     {
       "formula": "SiF4",
       "nombre": "Tetrafluoruro de silicio",
-      "alternativos": []
+      "alternativos": [
+        "Fluoruro de silicio"
+      ]
     },
     {
       "formula": "GeF2",
@@ -587,7 +705,9 @@
     {
       "formula": "ClF",
       "nombre": "Fluoruro de cloro",
-      "alternativos": []
+      "alternativos": [
+        "Monofluoruro de cloro"
+      ]
     },
     {
       "formula": "ClF3",
@@ -607,7 +727,9 @@
     {
       "formula": "BrF",
       "nombre": "Fluoruro de bromo",
-      "alternativos": []
+      "alternativos": [
+        "Monofluoruro de bromo"
+      ]
     },
     {
       "formula": "BrF3",
@@ -627,7 +749,9 @@
     {
       "formula": "IF",
       "nombre": "Fluoruro de yodo",
-      "alternativos": []
+      "alternativos": [
+        "Monofluoruro de yodo"
+      ]
     },
     {
       "formula": "IF3",
@@ -647,52 +771,72 @@
     {
       "formula": "LiCl",
       "nombre": "Cloruro de litio",
-      "alternativos": []
+      "alternativos": [
+        "Monocloruro de litio"
+      ]
     },
     {
       "formula": "NaCl",
       "nombre": "Cloruro de sodio",
-      "alternativos": []
+      "alternativos": [
+        "Monocloruro de sodio"
+      ]
     },
     {
       "formula": "KCl",
       "nombre": "Cloruro de potasio",
-      "alternativos": []
+      "alternativos": [
+        "Monocloruro de potasio"
+      ]
     },
     {
       "formula": "RbCl",
       "nombre": "Cloruro de rubidio",
-      "alternativos": []
+      "alternativos": [
+        "Monocloruro de rubidio"
+      ]
     },
     {
       "formula": "CsCl",
       "nombre": "Cloruro de cesio",
-      "alternativos": []
+      "alternativos": [
+        "Monocloruro de cesio"
+      ]
     },
     {
       "formula": "BeCl2",
       "nombre": "Cloruro de berilio",
-      "alternativos": []
+      "alternativos": [
+        "Dicloruro de berilio"
+      ]
     },
     {
       "formula": "MgCl2",
       "nombre": "Cloruro de magnesio",
-      "alternativos": []
+      "alternativos": [
+        "Dicloruro de magnesio"
+      ]
     },
     {
       "formula": "CaCl2",
       "nombre": "Cloruro de calcio",
-      "alternativos": []
+      "alternativos": [
+        "Dicloruro de calcio"
+      ]
     },
     {
       "formula": "SrCl2",
       "nombre": "Cloruro de estroncio",
-      "alternativos": []
+      "alternativos": [
+        "Dicloruro de estroncio"
+      ]
     },
     {
       "formula": "BaCl2",
       "nombre": "Cloruro de bario",
-      "alternativos": []
+      "alternativos": [
+        "Dicloruro de bario"
+      ]
     },
     {
       "formula": "CrCl2",
@@ -757,7 +901,9 @@
     {
       "formula": "CuCl",
       "nombre": "Cloruro de cobre",
-      "alternativos": []
+      "alternativos": [
+        "Monocloruro de cobre"
+      ]
     },
     {
       "formula": "CuCl2",
@@ -767,7 +913,9 @@
     {
       "formula": "ZnCl2",
       "nombre": "Cloruro de zinc",
-      "alternativos": []
+      "alternativos": [
+        "Dicloruro de zinc"
+      ]
     },
     {
       "formula": "PdCl2",
@@ -792,12 +940,16 @@
     {
       "formula": "AgCl",
       "nombre": "Cloruro de plata",
-      "alternativos": []
+      "alternativos": [
+        "Monocloruro de plata"
+      ]
     },
     {
       "formula": "CdCl2",
       "nombre": "Cloruro de cadmio",
-      "alternativos": []
+      "alternativos": [
+        "Dicloruro de cadmio"
+      ]
     },
     {
       "formula": "Hg2Cl2",
@@ -812,7 +964,9 @@
     {
       "formula": "AuCl",
       "nombre": "Cloruro de oro",
-      "alternativos": []
+      "alternativos": [
+        "Monocloruro de oro"
+      ]
     },
     {
       "formula": "AuCl3",
@@ -822,22 +976,30 @@
     {
       "formula": "BCl3",
       "nombre": "Cloruro de boro",
-      "alternativos": []
+      "alternativos": [
+        "Tricloruro de boro"
+      ]
     },
     {
       "formula": "AlCl3",
       "nombre": "Cloruro de aluminio",
-      "alternativos": []
+      "alternativos": [
+        "Tricloruro de aluminio"
+      ]
     },
     {
       "formula": "GaCl3",
       "nombre": "Tricloruro de galio",
-      "alternativos": []
+      "alternativos": [
+        "Cloruro de galio"
+      ]
     },
     {
       "formula": "InCl",
       "nombre": "Cloruro de indio",
-      "alternativos": []
+      "alternativos": [
+        "Monocloruro de indio"
+      ]
     },
     {
       "formula": "InCl3",
@@ -847,7 +1009,9 @@
     {
       "formula": "TlCl",
       "nombre": "Cloruro de talio",
-      "alternativos": []
+      "alternativos": [
+        "Monocloruro de talio"
+      ]
     },
     {
       "formula": "TlCl3",
@@ -862,7 +1026,9 @@
     {
       "formula": "SiCl4",
       "nombre": "Tetracloruro de silicio",
-      "alternativos": []
+      "alternativos": [
+        "Cloruro de silicio"
+      ]
     },
     {
       "formula": "GeCl2",
@@ -982,7 +1148,9 @@
     {
       "formula": "BrCl",
       "nombre": "Cloruro de bromo",
-      "alternativos": []
+      "alternativos": [
+        "Monocloruro de bromo"
+      ]
     },
     {
       "formula": "BrCl3",
@@ -1002,7 +1170,9 @@
     {
       "formula": "ICl",
       "nombre": "Cloruro de yodo",
-      "alternativos": []
+      "alternativos": [
+        "Monocloruro de yodo"
+      ]
     },
     {
       "formula": "ICl3",
@@ -1022,52 +1192,72 @@
     {
       "formula": "LiBr",
       "nombre": "Bromuro de litio",
-      "alternativos": []
+      "alternativos": [
+        "Monobromuro de litio"
+      ]
     },
     {
       "formula": "NaBr",
       "nombre": "Bromuro de sodio",
-      "alternativos": []
+      "alternativos": [
+        "Monobromuro de sodio"
+      ]
     },
     {
       "formula": "KBr",
       "nombre": "Bromuro de potasio",
-      "alternativos": []
+      "alternativos": [
+        "Monobromuro de potasio"
+      ]
     },
     {
       "formula": "RbBr",
       "nombre": "Bromuro de rubidio",
-      "alternativos": []
+      "alternativos": [
+        "Monobromuro de rubidio"
+      ]
     },
     {
       "formula": "CsBr",
       "nombre": "Bromuro de cesio",
-      "alternativos": []
+      "alternativos": [
+        "Monobromuro de cesio"
+      ]
     },
     {
       "formula": "BeBr2",
       "nombre": "Bromuro de berilio",
-      "alternativos": []
+      "alternativos": [
+        "Dibromuro de berilio"
+      ]
     },
     {
       "formula": "MgBr2",
       "nombre": "Bromuro de magnesio",
-      "alternativos": []
+      "alternativos": [
+        "Dibromuro de magnesio"
+      ]
     },
     {
       "formula": "CaBr2",
       "nombre": "Bromuro de calcio",
-      "alternativos": []
+      "alternativos": [
+        "Dibromuro de calcio"
+      ]
     },
     {
       "formula": "SrBr2",
       "nombre": "Bromuro de estroncio",
-      "alternativos": []
+      "alternativos": [
+        "Dibromuro de estroncio"
+      ]
     },
     {
       "formula": "BaBr2",
       "nombre": "Bromuro de bario",
-      "alternativos": []
+      "alternativos": [
+        "Dibromuro de bario"
+      ]
     },
     {
       "formula": "CrBr2",
@@ -1132,7 +1322,9 @@
     {
       "formula": "CuBr",
       "nombre": "Bromuro de cobre",
-      "alternativos": []
+      "alternativos": [
+        "Monobromuro de cobre"
+      ]
     },
     {
       "formula": "CuBr2",
@@ -1142,7 +1334,9 @@
     {
       "formula": "ZnBr2",
       "nombre": "Bromuro de zinc",
-      "alternativos": []
+      "alternativos": [
+        "Dibromuro de zinc"
+      ]
     },
     {
       "formula": "PdBr2",
@@ -1167,12 +1361,16 @@
     {
       "formula": "AgBr",
       "nombre": "Bromuro de plata",
-      "alternativos": []
+      "alternativos": [
+        "Monobromuro de plata"
+      ]
     },
     {
       "formula": "CdBr2",
       "nombre": "Bromuro de cadmio",
-      "alternativos": []
+      "alternativos": [
+        "Dibromuro de cadmio"
+      ]
     },
     {
       "formula": "Hg2Br2",
@@ -1187,7 +1385,9 @@
     {
       "formula": "AuBr",
       "nombre": "Bromuro de oro",
-      "alternativos": []
+      "alternativos": [
+        "Monobromuro de oro"
+      ]
     },
     {
       "formula": "AuBr3",
@@ -1197,22 +1397,30 @@
     {
       "formula": "BBr3",
       "nombre": "Bromuro de boro",
-      "alternativos": []
+      "alternativos": [
+        "Tribromuro de boro"
+      ]
     },
     {
       "formula": "AlBr3",
       "nombre": "Bromuro de aluminio",
-      "alternativos": []
+      "alternativos": [
+        "Tribromuro de aluminio"
+      ]
     },
     {
       "formula": "GaBr3",
       "nombre": "Tribromuro de galio",
-      "alternativos": []
+      "alternativos": [
+        "Bromuro de galio"
+      ]
     },
     {
       "formula": "InBr",
       "nombre": "Bromuro de indio",
-      "alternativos": []
+      "alternativos": [
+        "Monobromuro de indio"
+      ]
     },
     {
       "formula": "InBr3",
@@ -1222,7 +1430,9 @@
     {
       "formula": "TlBr",
       "nombre": "Bromuro de talio",
-      "alternativos": []
+      "alternativos": [
+        "Monobromuro de talio"
+      ]
     },
     {
       "formula": "TlBr3",
@@ -1237,7 +1447,9 @@
     {
       "formula": "SiBr4",
       "nombre": "Tetrabromuro de silicio",
-      "alternativos": []
+      "alternativos": [
+        "Bromuro de silicio"
+      ]
     },
     {
       "formula": "GeBr2",
@@ -1357,7 +1569,9 @@
     {
       "formula": "IBr",
       "nombre": "Bromuro de yodo",
-      "alternativos": []
+      "alternativos": [
+        "Monobromuro de yodo"
+      ]
     },
     {
       "formula": "IBr3",
@@ -1377,52 +1591,72 @@
     {
       "formula": "LiI",
       "nombre": "Yoduro de litio",
-      "alternativos": []
+      "alternativos": [
+        "Monoyoduro de litio"
+      ]
     },
     {
       "formula": "NaI",
       "nombre": "Yoduro de sodio",
-      "alternativos": []
+      "alternativos": [
+        "Monoyoduro de sodio"
+      ]
     },
     {
       "formula": "KI",
       "nombre": "Yoduro de potasio",
-      "alternativos": []
+      "alternativos": [
+        "Monoyoduro de potasio"
+      ]
     },
     {
       "formula": "RbI",
       "nombre": "Yoduro de rubidio",
-      "alternativos": []
+      "alternativos": [
+        "Monoyoduro de rubidio"
+      ]
     },
     {
       "formula": "CsI",
       "nombre": "Yoduro de cesio",
-      "alternativos": []
+      "alternativos": [
+        "Monoyoduro de cesio"
+      ]
     },
     {
       "formula": "BeI2",
       "nombre": "Yoduro de berilio",
-      "alternativos": []
+      "alternativos": [
+        "Diyoduro de berilio"
+      ]
     },
     {
       "formula": "MgI2",
       "nombre": "Yoduro de magnesio",
-      "alternativos": []
+      "alternativos": [
+        "Diyoduro de magnesio"
+      ]
     },
     {
       "formula": "CaI2",
       "nombre": "Yoduro de calcio",
-      "alternativos": []
+      "alternativos": [
+        "Diyoduro de calcio"
+      ]
     },
     {
       "formula": "SrI2",
       "nombre": "Yoduro de estroncio",
-      "alternativos": []
+      "alternativos": [
+        "Diyoduro de estroncio"
+      ]
     },
     {
       "formula": "BaI2",
       "nombre": "Yoduro de bario",
-      "alternativos": []
+      "alternativos": [
+        "Diyoduro de bario"
+      ]
     },
     {
       "formula": "CrI2",
@@ -1487,7 +1721,9 @@
     {
       "formula": "CuI",
       "nombre": "Yoduro de cobre",
-      "alternativos": []
+      "alternativos": [
+        "Monoyoduro de cobre"
+      ]
     },
     {
       "formula": "CuI2",
@@ -1497,7 +1733,9 @@
     {
       "formula": "ZnI2",
       "nombre": "Yoduro de zinc",
-      "alternativos": []
+      "alternativos": [
+        "Diyoduro de zinc"
+      ]
     },
     {
       "formula": "PdI2",
@@ -1522,12 +1760,16 @@
     {
       "formula": "AgI",
       "nombre": "Yoduro de plata",
-      "alternativos": []
+      "alternativos": [
+        "Monoyoduro de plata"
+      ]
     },
     {
       "formula": "CdI2",
       "nombre": "Yoduro de cadmio",
-      "alternativos": []
+      "alternativos": [
+        "Diyoduro de cadmio"
+      ]
     },
     {
       "formula": "Hg2I2",
@@ -1542,7 +1784,9 @@
     {
       "formula": "AuI",
       "nombre": "Yoduro de oro",
-      "alternativos": []
+      "alternativos": [
+        "Monoyoduro de oro"
+      ]
     },
     {
       "formula": "AuI3",
@@ -1552,22 +1796,30 @@
     {
       "formula": "BI3",
       "nombre": "Yoduro de boro",
-      "alternativos": []
+      "alternativos": [
+        "Triyoduro de boro"
+      ]
     },
     {
       "formula": "AlI3",
       "nombre": "Yoduro de aluminio",
-      "alternativos": []
+      "alternativos": [
+        "Triyoduro de aluminio"
+      ]
     },
     {
       "formula": "GaI3",
       "nombre": "Triyoduro de galio",
-      "alternativos": []
+      "alternativos": [
+        "Yoduro de galio"
+      ]
     },
     {
       "formula": "InI",
       "nombre": "Yoduro de indio",
-      "alternativos": []
+      "alternativos": [
+        "Monoyoduro de indio"
+      ]
     },
     {
       "formula": "InI3",
@@ -1577,7 +1829,9 @@
     {
       "formula": "TlI",
       "nombre": "Yoduro de talio",
-      "alternativos": []
+      "alternativos": [
+        "Monoyoduro de talio"
+      ]
     },
     {
       "formula": "TlI3",
@@ -1592,7 +1846,9 @@
     {
       "formula": "SiI4",
       "nombre": "Tetrayoduro de silicio",
-      "alternativos": []
+      "alternativos": [
+        "Yoduro de silicio"
+      ]
     },
     {
       "formula": "GeI2",
@@ -1712,7 +1968,9 @@
     {
       "formula": "MnS",
       "nombre": "Sulfuro de manganeso",
-      "alternativos": []
+      "alternativos": [
+        "Monosulfuro de manganeso"
+      ]
     }
   ]
 }

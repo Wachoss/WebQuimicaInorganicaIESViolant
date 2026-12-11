@@ -18,6 +18,8 @@
 
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
+import { deducir } from '../docs/js/quimica.js';
+import { normalizarNombre } from '../docs/js/correccion.js';
 
 const ORIGEN = 'FQv1.1.1/pag';
 const DESTINO = 'docs/data';
@@ -189,6 +191,48 @@ for (const n of NUEVOS.compuestos) {
   if (nuevo.nombre.startsWith('Seleniato ')) nuevo.alternativos.push(nuevo.nombre.replace('Seleniato', 'Selenato'));
   seccion.porFormula.set(n.formula, nuevo);
   seccion.compuestos.push(nuevo);
+}
+
+// Binarios: se aceptan también los nombres que da el constructor para la
+// misma fórmula (docs/js/quimica.js). Así el test y el constructor dan por
+// buenos los mismos nombres. Sobre todo:
+// - el nombre IUPAC con todos los prefijos, aunque el elemento tenga una sola
+//   valencia: "trióxido de dialuminio" además de "óxido de aluminio";
+// - y al revés, sin prefijos cuando no hay ambigüedad: "óxido de galio";
+// - "monóxido de cromo" además de "óxido de cromo", y "pentóxido" además de
+//   "pentaóxido".
+// Solo se añaden alternativos: el nombre principal (el que se muestra) no cambia.
+const ELEMENTOS = Object.fromEntries(
+  JSON.parse(readFileSync(join(DESTINO, 'elementos.json'), 'utf8')).elementos.map((e) => [e.simbolo, e]),
+);
+for (const s of secciones.values()) {
+  if (s.grupo !== 'binarios') continue;
+  for (const c of s.compuestos) {
+    const generado = deducir(c.formula.replace('(aq)', ''), ELEMENTOS, s.tipo === 'peroxidos');
+    const nombres = generado?.nombres[s.sistema];
+    if (!nombres) continue;
+    const ya = new Set([c.nombre, ...c.alternativos].map(normalizarNombre));
+    for (const n of [nombres.nombre, ...nombres.alternativos]) {
+      if (ya.has(normalizarNombre(n))) continue;
+      ya.add(normalizarNombre(n));
+      c.alternativos.push(n);
+    }
+  }
+}
+
+// Un nombre no puede valer para dos fórmulas de la misma sección: en modo
+// formulación se aceptarían las dos.
+for (const s of secciones.values()) {
+  const formulasPorNombre = new Map();
+  for (const c of s.compuestos) {
+    for (const n of [c.nombre, ...c.alternativos].map(normalizarNombre)) {
+      if (!formulasPorNombre.has(n)) formulasPorNombre.set(n, new Set());
+      formulasPorNombre.get(n).add(c.formula);
+    }
+  }
+  for (const [n, formulas] of formulasPorNombre) {
+    if (formulas.size > 1) avisar(`docs/data/${s.id}.json`, `"${n}" vale para ${[...formulas].join(', ')}`);
+  }
 }
 
 for (const k of CORRECCIONES.filter((k) => !usadas.has(k))) {

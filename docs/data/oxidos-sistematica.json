@@ -7,57 +7,84 @@
     {
       "formula": "Li2O",
       "nombre": "Óxido de litio",
-      "alternativos": []
+      "alternativos": [
+        "Óxido de dilitio",
+        "Monóxido de dilitio"
+      ]
     },
     {
       "formula": "Na2O",
       "nombre": "Óxido de sodio",
-      "alternativos": []
+      "alternativos": [
+        "Óxido de disodio",
+        "Monóxido de disodio"
+      ]
     },
     {
       "formula": "K2O",
       "nombre": "Óxido de potasio",
-      "alternativos": []
+      "alternativos": [
+        "Óxido de dipotasio",
+        "Monóxido de dipotasio"
+      ]
     },
     {
       "formula": "Rb2O",
       "nombre": "Óxido de rubidio",
-      "alternativos": []
+      "alternativos": [
+        "Óxido de dirubidio",
+        "Monóxido de dirubidio"
+      ]
     },
     {
       "formula": "Cs2O",
       "nombre": "Óxido de cesio",
-      "alternativos": []
+      "alternativos": [
+        "Óxido de dicesio",
+        "Monóxido de dicesio"
+      ]
     },
     {
       "formula": "BeO",
       "nombre": "Óxido de berilio",
-      "alternativos": []
+      "alternativos": [
+        "Monóxido de berilio"
+      ]
     },
     {
       "formula": "MgO",
       "nombre": "Óxido de magnesio",
-      "alternativos": []
+      "alternativos": [
+        "Monóxido de magnesio"
+      ]
     },
     {
       "formula": "CaO",
       "nombre": "Óxido de calcio",
-      "alternativos": []
+      "alternativos": [
+        "Monóxido de calcio"
+      ]
     },
     {
       "formula": "SrO",
       "nombre": "Óxido de estroncio",
-      "alternativos": []
+      "alternativos": [
+        "Monóxido de estroncio"
+      ]
     },
     {
       "formula": "BaO",
       "nombre": "Óxido de bario",
-      "alternativos": []
+      "alternativos": [
+        "Monóxido de bario"
+      ]
     },
     {
       "formula": "CrO",
       "nombre": "Óxido de cromo",
-      "alternativos": []
+      "alternativos": [
+        "Monóxido de cromo"
+      ]
     },
     {
       "formula": "Cr2O3",
@@ -72,7 +99,9 @@
     {
       "formula": "MnO",
       "nombre": "Óxido de manganeso",
-      "alternativos": []
+      "alternativos": [
+        "Monóxido de manganeso"
+      ]
     },
     {
       "formula": "Mn2O3",
@@ -92,12 +121,16 @@
     {
       "formula": "Mn2O7",
       "nombre": "Heptaóxido de dimanganeso",
-      "alternativos": []
+      "alternativos": [
+        "Heptóxido de dimanganeso"
+      ]
     },
     {
       "formula": "FeO",
       "nombre": "Óxido de hierro",
-      "alternativos": []
+      "alternativos": [
+        "Monóxido de hierro"
+      ]
     },
     {
       "formula": "Fe2O3",
@@ -107,7 +140,9 @@
     {
       "formula": "CoO",
       "nombre": "Óxido de cobalto",
-      "alternativos": []
+      "alternativos": [
+        "Monóxido de cobalto"
+      ]
     },
     {
       "formula": "Co2O3",
@@ -117,7 +152,9 @@
     {
       "formula": "NiO",
       "nombre": "Óxido de níquel",
-      "alternativos": []
+      "alternativos": [
+        "Monóxido de níquel"
+      ]
     },
     {
       "formula": "Ni2O3",
@@ -127,22 +164,30 @@
     {
       "formula": "Cu2O",
       "nombre": "Óxido de dicobre",
-      "alternativos": []
+      "alternativos": [
+        "Monóxido de dicobre"
+      ]
     },
     {
       "formula": "CuO",
       "nombre": "Óxido de cobre",
-      "alternativos": []
+      "alternativos": [
+        "Monóxido de cobre"
+      ]
     },
     {
       "formula": "ZnO",
       "nombre": "Óxido de zinc",
-      "alternativos": []
+      "alternativos": [
+        "Monóxido de zinc"
+      ]
     },
     {
       "formula": "PdO",
       "nombre": "Óxido de paladio",
-      "alternativos": []
+      "alternativos": [
+        "Monóxido de paladio"
+      ]
     },
     {
       "formula": "PdO2",
@@ -152,7 +197,9 @@
     {
       "formula": "PtO",
       "nombre": "Óxido de platino",
-      "alternativos": []
+      "alternativos": [
+        "Monóxido de platino"
+      ]
     },
     {
       "formula": "PtO2",
@@ -162,27 +209,38 @@
     {
       "formula": "Ag2O",
       "nombre": "Óxido de plata",
-      "alternativos": []
+      "alternativos": [
+        "Óxido de diplata",
+        "Monóxido de diplata"
+      ]
     },
     {
       "formula": "CdO",
       "nombre": "Óxido de cadmio",
-      "alternativos": []
+      "alternativos": [
+        "Monóxido de cadmio"
+      ]
     },
     {
       "formula": "Hg2O",
       "nombre": "Óxido de dimercurio",
-      "alternativos": []
+      "alternativos": [
+        "Monóxido de dimercurio"
+      ]
     },
     {
       "formula": "HgO",
       "nombre": "Óxido de mercurio",
-      "alternativos": []
+      "alternativos": [
+        "Monóxido de mercurio"
+      ]
     },
     {
       "formula": "Au2O",
       "nombre": "Óxido de dioro",
-      "alternativos": []
+      "alternativos": [
+        "Monóxido de dioro"
+      ]
     },
     {
       "formula": "Au2O3",
@@ -192,22 +250,30 @@
     {
       "formula": "B2O3",
       "nombre": "Óxido de boro",
-      "alternativos": []
+      "alternativos": [
+        "Trióxido de diboro"
+      ]
     },
     {
       "formula": "Al2O3",
       "nombre": "Óxido de aluminio",
-      "alternativos": []
+      "alternativos": [
+        "Trióxido de dialuminio"
+      ]
     },
     {
       "formula": "Ga2O3",
       "nombre": "Trióxido de digalio",
-      "alternativos": []
+      "alternativos": [
+        "Óxido de galio"
+      ]
     },
     {
       "formula": "In2O",
       "nombre": "Óxido de diindio",
-      "alternativos": []
+      "alternativos": [
+        "Monóxido de diindio"
+      ]
     },
     {
       "formula": "In2O3",
@@ -217,7 +283,9 @@
     {
       "formula": "Tl2O",
       "nombre": "Óxido de ditalio",
-      "alternativos": []
+      "alternativos": [
+        "Monóxido de ditalio"
+      ]
     },
     {
       "formula": "Tl2O3",
@@ -227,7 +295,9 @@
     {
       "formula": "CO",
       "nombre": "Monóxido de carbono",
-      "alternativos": []
+      "alternativos": [
+        "Óxido de carbono"
+      ]
     },
     {
       "formula": "CO2",
@@ -237,12 +307,16 @@
     {
       "formula": "SiO2",
       "nombre": "Dióxido de silicio",
-      "alternativos": []
+      "alternativos": [
+        "Óxido de silicio"
+      ]
     },
     {
       "formula": "GeO",
       "nombre": "Óxido de germanio",
-      "alternativos": []
+      "alternativos": [
+        "Monóxido de germanio"
+      ]
     },
     {
       "formula": "GeO2",
@@ -252,7 +326,9 @@
     {
       "formula": "SnO",
       "nombre": "Óxido de estaño",
-      "alternativos": []
+      "alternativos": [
+        "Monóxido de estaño"
+      ]
     },
     {
       "formula": "SnO2",
@@ -262,7 +338,9 @@
     {
       "formula": "PbO",
       "nombre": "Óxido de plomo",
-      "alternativos": []
+      "alternativos": [
+        "Monóxido de plomo"
+      ]
     },
     {
       "formula": "PbO2",
@@ -272,12 +350,16 @@
     {
       "formula": "N2O",
       "nombre": "Óxido de dinitrógeno",
-      "alternativos": []
+      "alternativos": [
+        "Monóxido de dinitrógeno"
+      ]
     },
     {
       "formula": "NO",
       "nombre": "Monóxido de nitrógeno",
-      "alternativos": []
+      "alternativos": [
+        "Óxido de nitrógeno"
+      ]
     },
     {
       "formula": "N2O3",
@@ -292,7 +374,9 @@
     {
       "formula": "N2O5",
       "nombre": "Pentaóxido de dinitrógeno",
-      "alternativos": []
+      "alternativos": [
+        "Pentóxido de dinitrógeno"
+      ]
     },
     {
       "formula": "P2O3",
@@ -302,7 +386,9 @@
     {
       "formula": "P2O5",
       "nombre": "Pentaóxido de difósforo",
-      "alternativos": []
+      "alternativos": [
+        "Pentóxido de difósforo"
+      ]
     },
     {
       "formula": "As2O3",
@@ -312,7 +398,9 @@
     {
       "formula": "As2O5",
       "nombre": "Pentaóxido de diarsénico",
-      "alternativos": []
+      "alternativos": [
+        "Pentóxido de diarsénico"
+      ]
     },
     {
       "formula": "Sb2O3",
@@ -322,7 +410,9 @@
     {
       "formula": "Sb2O5",
       "nombre": "Pentaóxido de diantimonio",
-      "alternativos": []
+      "alternativos": [
+        "Pentóxido de diantimonio"
+      ]
     },
     {
       "formula": "Bi2O3",
@@ -332,12 +422,16 @@
     {
       "formula": "Bi2O5",
       "nombre": "Pentaóxido de dibismuto",
-      "alternativos": []
+      "alternativos": [
+        "Pentóxido de dibismuto"
+      ]
     },
     {
       "formula": "SO",
       "nombre": "Monóxido de azufre",
-      "alternativos": []
+      "alternativos": [
+        "Óxido de azufre"
+      ]
     },
     {
       "formula": "SO2",
@@ -352,7 +446,9 @@
     {
       "formula": "SeO",
       "nombre": "Óxido de selenio",
-      "alternativos": []
+      "alternativos": [
+        "Monóxido de selenio"
+      ]
     },
     {
       "formula": "SeO2",
@@ -367,7 +463,9 @@
     {
       "formula": "TeO",
       "nombre": "Óxido de teluro",
-      "alternativos": []
+      "alternativos": [
+        "Monóxido de teluro"
+      ]
     },
     {
       "formula": "TeO2",

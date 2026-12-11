@@ -7,52 +7,72 @@
     {
       "formula": "LiH",
       "nombre": "Hidruro de litio",
-      "alternativos": []
+      "alternativos": [
+        "Monohidruro de litio"
+      ]
     },
     {
       "formula": "NaH",
       "nombre": "Hidruro de sodio",
-      "alternativos": []
+      "alternativos": [
+        "Monohidruro de sodio"
+      ]
     },
     {
       "formula": "KH",
       "nombre": "Hidruro de potasio",
-      "alternativos": []
+      "alternativos": [
+        "Monohidruro de potasio"
+      ]
     },
     {
       "formula": "RbH",
       "nombre": "Hidruro de rubidio",
-      "alternativos": []
+      "alternativos": [
+        "Monohidruro de rubidio"
+      ]
     },
     {
       "formula": "CsH",
       "nombre": "Hidruro de cesio",
-      "alternativos": []
+      "alternativos": [
+        "Monohidruro de cesio"
+      ]
     },
     {
       "formula": "BeH2",
       "nombre": "Hidruro de berilio",
-      "alternativos": []
+      "alternativos": [
+        "Dihidruro de berilio"
+      ]
     },
     {
       "formula": "MgH2",
       "nombre": "Hidruro de magnesio",
-      "alternativos": []
+      "alternativos": [
+        "Dihidruro de magnesio"
+      ]
     },
     {
       "formula": "CaH2",
       "nombre": "Hidruro de calcio",
-      "alternativos": []
+      "alternativos": [
+        "Dihidruro de calcio"
+      ]
     },
     {
       "formula": "SrH2",
       "nombre": "Hidruro de estroncio",
-      "alternativos": []
+      "alternativos": [
+        "Dihidruro de estroncio"
+      ]
     },
     {
       "formula": "BaH2",
       "nombre": "Hidruro de bario",
-      "alternativos": []
+      "alternativos": [
+        "Dihidruro de bario"
+      ]
     },
     {
       "formula": "CrH2",
@@ -117,7 +137,9 @@
     {
       "formula": "CuH",
       "nombre": "Hidruro de cobre",
-      "alternativos": []
+      "alternativos": [
+        "Monohidruro de cobre"
+      ]
     },
     {
       "formula": "CuH2",
@@ -127,7 +149,9 @@
     {
       "formula": "ZnH2",
       "nombre": "Hidruro de zinc",
-      "alternativos": []
+      "alternativos": [
+        "Dihidruro de zinc"
+      ]
     },
     {
       "formula": "PdH2",
@@ -152,12 +176,16 @@
     {
       "formula": "AgH",
       "nombre": "Hidruro de plata",
-      "alternativos": []
+      "alternativos": [
+        "Monohidruro de plata"
+      ]
     },
     {
       "formula": "CdH2",
       "nombre": "Hidruro de cadmio",
-      "alternativos": []
+      "alternativos": [
+        "Dihidruro de cadmio"
+      ]
     },
     {
       "formula": "HgH2",
@@ -167,7 +195,9 @@
     {
       "formula": "AuH",
       "nombre": "Hidruro de oro",
-      "alternativos": []
+      "alternativos": [
+        "Monohidruro de oro"
+      ]
     },
     {
       "formula": "AuH3",
@@ -177,22 +207,30 @@
     {
       "formula": "BH3",
       "nombre": "Hidruro de boro",
-      "alternativos": []
+      "alternativos": [
+        "Trihidruro de boro"
+      ]
     },
     {
       "formula": "AlH3",
       "nombre": "Hidruro de aluminio",
-      "alternativos": []
+      "alternativos": [
+        "Trihidruro de aluminio"
+      ]
     },
     {
       "formula": "GaH3",
       "nombre": "Trihidruro de galio",
-      "alternativos": []
+      "alternativos": [
+        "Hidruro de galio"
+      ]
     },
     {
       "formula": "InH",
       "nombre": "Hidruro de indio",
-      "alternativos": []
+      "alternativos": [
+        "Monohidruro de indio"
+      ]
     },
     {
       "formula": "InH3",
@@ -202,7 +240,9 @@
     {
       "formula": "TlH",
       "nombre": "Hidruro de talio",
-      "alternativos": []
+      "alternativos": [
+        "Monohidruro de talio"
+      ]
     },
     {
       "formula": "TlH3",
@@ -217,7 +257,9 @@
     {
       "formula": "SiH4",
       "nombre": "Tetrahidruro de silicio",
-      "alternativos": []
+      "alternativos": [
+        "Hidruro de silicio"
+      ]
     },
     {
       "formula": "GeH2",
@@ -277,37 +319,54 @@
     {
       "formula": "H2S",
       "nombre": "Sulfuro de hidrógeno",
-      "alternativos": []
+      "alternativos": [
+        "Sulfuro de dihidrógeno",
+        "Monosulfuro de dihidrógeno"
+      ]
     },
     {
       "formula": "H2Se",
       "nombre": "Selenuro de hidrógeno",
-      "alternativos": []
+      "alternativos": [
+        "Selenuro de dihidrógeno",
+        "Monoselenuro de dihidrógeno"
+      ]
     },
     {
       "formula": "H2Te",
       "nombre": "Telururo de hidrógeno",
-      "alternativos": []
+      "alternativos": [
+        "Telururo de dihidrógeno",
+        "Monotelururo de dihidrógeno"
+      ]
     },
     {
       "formula": "HF",
       "nombre": "Fluoruro de hidrógeno",
-      "alternativos": []
+      "alternativos": [
+        "Monofluoruro de hidrógeno"
+      ]
     },
     {
       "formula": "HCl",
       "nombre": "Cloruro de hidrógeno",
-      "alternativos": []
+      "alternativos": [
+        "Monocloruro de hidrógeno"
+      ]
     },
     {
       "formula": "HBr",
       "nombre": "Bromuro de hidrógeno",
-      "alternativos": []
+      "alternativos": [
+        "Monobromuro de hidrógeno"
+      ]
     },
     {
       "formula": "HI",
       "nombre": "Yoduro de hidrógeno",
-      "alternativos": []
+      "alternativos": [
+        "Monoyoduro de hidrógeno"
+      ]
     }
   ]
 }
